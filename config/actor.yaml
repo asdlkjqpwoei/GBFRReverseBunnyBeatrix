@@ -1,0 +1,34 @@
+id: pl2600
+name: 贝阿朵丽丝
+package:
+  character: Beatrix
+  texture_prefix: br
+motion:
+  drivers:
+  - _dee
+  - _dfe
+  base_peak: 15204
+  template_sha256: 7567938de3c25a2e2761189b2d7a8d8e8b436192c320708fca8892b53824fed4
+albedo:
+  black:
+    '10': pl2600_rb6_veil_b_lod0_albd
+    '11': pl2600_rb4_hose_b_lod0_albd
+    '12': rb4_shoe_b_lod0_albd
+    '13': rb4_satin_b_lod0_albd
+    '14': rb4_satin_b_lod0_albd
+    '15': rb4_gold_lod0_albd
+    '16': pl2600_rb4_skin_lod0_albd
+    '17': rb4_satin_b_lod0_albd
+    '18': pl2600_rb6_veil_b_lod0_albd
+    '19': pl2600_rb4_skin_b_lod0_albd
+  white:
+    '10': pl2600_rb6_veil_w_lod0_albd
+    '11': pl2600_rb4_hose_w_lod0_albd
+    '12': rb4_shoe_w_lod0_albd
+    '13': rb4_satin_w_lod0_albd
+    '14': rb4_ivory_lod0_albd
+    '15': rb4_gold_lod0_albd
+    '16': pl2600_rb4_skin_lod0_albd
+    '17': rb4_ivory_lod0_albd
+    '18': pl2600_rb6_veil_w_lod0_albd
+    '19': pl2600_rb4_skin_w_lod0_albd

@@ -1,0 +1,18 @@
+{
+  "ModName": "ReverseBunnyBeatrix",
+  "ModVersion": "1.0.1",
+  "ModAuthor": "Assassin",
+  "ModDll": "",
+  "ModIcon": "",
+  "IsLibrary": false,
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "gbfrelink.utility.manager"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "granblue_fantasy_relink.exe"
+  ],
+  "ModId": "gbfr.reversebunny.beatrix",
+  "ModDescription": "Reverse Bunny Beatrix"
+}
