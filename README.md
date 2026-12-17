@@ -1,3 +1,3 @@
-# Granblue Fantasy Relink Reverse Bunny for Beartrix
+# Granblue Fantasy Relink Reverse Bunny for Beatrix
 
 Made by OpenAI.
